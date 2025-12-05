@@ -1,5 +1,9 @@
 from bisect import bisect_left
-from collections import deque, Hashable
+from collections import deque
+try: # for Python >= 3.3
+    from collections.abc import Hashable
+except ImportError: # for Python < 3.3
+    from collections import Hashable
 from Ranger.src.Collections.RangeMap import RangeMap
 from Ranger.src.Range.Range import Range
 from Ranger.src.Range.Cut import Cut
